@@ -1,5 +1,7 @@
 # AI Invoice Parser → Excel
 
+![cover](docs/cover.png)
+
 Drop a folder of supplier invoices (PDF, PNG, JPG — scanned or digital, any layout) and get a clean
 Excel workbook in minutes. AI reads the documents; **code double-checks every number**, so bad reads and
 invoices that don't add up are flagged instead of silently landing in your books.
